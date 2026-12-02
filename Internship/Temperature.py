@@ -10,3 +10,12 @@ def f_to_c(f):
     return formula
 print(f_to_c(100))
 
+#Vowels
+def count_vowel(text):
+    count =0
+    for ch in text:
+        if ch.lower() in "a,e,i,o,u":
+            count+=1
+    return count
+
+print(count_vowel("KATHMANDU"))
