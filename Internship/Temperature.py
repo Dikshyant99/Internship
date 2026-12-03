@@ -19,3 +19,4 @@ def count_vowel(text):
     return count
 
 print(count_vowel("KATHMANDU"))
+

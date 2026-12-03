@@ -85,6 +85,28 @@ for i in range(1,101):
     else:
         print(i)
     '''
+    #Comprehension
+square=[i**2 for i in range(1,6)]
+print(square)
+
+d = {"a": 1, "b": 2}
+print("1" in d, "a" in d)
+
+print(len({1, 1, 2, 2, 3}))
+
+t = (5)
+print(type(t))
+
+try:
+    print(10 / 0)
+except ZeroDivisionError:
+    print("A")
+finally:
+    print("B")
+    
+
+    
+    
         
 
 
